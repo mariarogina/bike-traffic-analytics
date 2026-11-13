@@ -1,0 +1,60 @@
+# Keep project documentation local until ready
+/README.md
+
+# Local Python runtime and environments
+.tools/
+.venv/
+venv/
+env/
+.python-version
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.mplconfig/
+.jupyter/
+.ipython/
+.local/
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets.*
+.aws/
+# Future frontend outputs
+node_modules/
+dist/
+build/
+coverage/
+*.egg-info/
+# Datasets and generated artifacts (keep directory markers)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+figures/*
+!figures/.gitkeep
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.zip
+*.7z
+*.tar
+*.gz
+*.log
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
