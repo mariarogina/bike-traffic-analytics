@@ -1,5 +1,5 @@
-# Keep project documentation local until ready
-/README.md
+# Keep agent instructions local at every directory level
+AGENTS.md
 
 # Local Python runtime and environments
 .tools/
