@@ -1,3 +1,6 @@
+# Keep the portfolio README local until it is ready to publish
+/README.md
+
 # Keep agent instructions local at every directory level
 AGENTS.md
 
@@ -40,6 +43,15 @@ data/processed/*
 !data/processed/.gitkeep
 figures/*
 !figures/.gitkeep
+# Selected figures used in the portfolio README
+!figures/data_analysis/
+figures/data_analysis/*
+!figures/data_analysis/traffic_by_hour.png
+!figures/data_analysis/traffic_by_month.png
+!figures/traffic_prediction/
+figures/traffic_prediction/*
+!figures/traffic_prediction/station_model_comparison.png
+!figures/traffic_prediction/actual_vs_predicted.png
 *.parquet
 *.feather
 *.h5
