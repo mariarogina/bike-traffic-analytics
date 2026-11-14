@@ -1,0 +1,546 @@
+{
+  "features": [
+    "month",
+    "day_of_week",
+    "hour"
+  ],
+  "training_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "test_year": 2025,
+  "encoder_settings": {
+    "drop": "first",
+    "handle_unknown": "ignore"
+  },
+  "tree_settings": {
+    "max_depth": 8,
+    "min_samples_leaf": 100,
+    "random_state": 42
+  },
+  "samples": [
+    {
+      "Station": "Auroransilta",
+      "Training observations": 26301,
+      "Test observations": 8208
+    },
+    {
+      "Station": "Baana",
+      "Training observations": 11326,
+      "Test observations": 8749
+    },
+    {
+      "Station": "Eteläesplanadi",
+      "Training observations": 25996,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Hesperian puisto/Ooppera",
+      "Training observations": 24419,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Huopalahti (asema)",
+      "Training observations": 26301,
+      "Test observations": 8749
+    },
+    {
+      "Station": "Kaisaniemi/Eläintarhanlahti",
+      "Training observations": 21958,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Kaivokatu",
+      "Training observations": 25696,
+      "Test observations": 8639
+    },
+    {
+      "Station": "Kulosaaren silta et.",
+      "Training observations": 24453,
+      "Test observations": 8750
+    },
+    {
+      "Station": "Kulosaaren silta po. ",
+      "Training observations": 21774,
+      "Test observations": 8674
+    },
+    {
+      "Station": "Kuusisaarentie",
+      "Training observations": 26301,
+      "Test observations": 8749
+    },
+    {
+      "Station": "Käpylä - Pohjoisbaana",
+      "Training observations": 22767,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Lauttasaaren silta eteläpuoli",
+      "Training observations": 19860,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Lauttasaaren silta pohjoispuoli",
+      "Training observations": 19892,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Merikannontie",
+      "Training observations": 24442,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Munkkiniemen silta eteläpuoli",
+      "Training observations": 22661,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Munkkiniemi silta pohjoispuoli",
+      "Training observations": 20866,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Pitkäsilta länsipuoli",
+      "Training observations": 26301,
+      "Test observations": 7934
+    },
+    {
+      "Station": "Ratapihantie",
+      "Training observations": 24885,
+      "Test observations": 8759
+    },
+    {
+      "Station": "Viikin Baana",
+      "Training observations": 1191,
+      "Test observations": 8759
+    }
+  ],
+  "scores": [
+    {
+      "Station": "Auroransilta",
+      "Model": "Baseline",
+      "MAE": 48.17016583227182,
+      "RMSE": 67.34044667410673,
+      "R-squared": -0.007076369788383108
+    },
+    {
+      "Station": "Auroransilta",
+      "Model": "Linear Regression",
+      "MAE": 31.83350134675717,
+      "RMSE": 44.45034546280041,
+      "R-squared": 0.5612059788531543
+    },
+    {
+      "Station": "Auroransilta",
+      "Model": "Decision Tree",
+      "MAE": 19.123351864825015,
+      "RMSE": 34.171701496793105,
+      "R-squared": 0.7406754528702544
+    },
+    {
+      "Station": "Baana",
+      "Model": "Baseline",
+      "MAE": 95.52553288953867,
+      "RMSE": 139.9894991766817,
+      "R-squared": -0.04382388214988531
+    },
+    {
+      "Station": "Baana",
+      "Model": "Linear Regression",
+      "MAE": 60.713328292078145,
+      "RMSE": 89.52028934674392,
+      "R-squared": 0.5731460900072813
+    },
+    {
+      "Station": "Baana",
+      "Model": "Decision Tree",
+      "MAE": 42.44245317963253,
+      "RMSE": 75.8219833005197,
+      "R-squared": 0.6937849090460553
+    },
+    {
+      "Station": "Eteläesplanadi",
+      "Model": "Baseline",
+      "MAE": 44.49308156272507,
+      "RMSE": 61.36985835823101,
+      "R-squared": -0.03582391238068361
+    },
+    {
+      "Station": "Eteläesplanadi",
+      "Model": "Linear Regression",
+      "MAE": 27.6196462362011,
+      "RMSE": 37.94856954637024,
+      "R-squared": 0.6039349589424301
+    },
+    {
+      "Station": "Eteläesplanadi",
+      "Model": "Decision Tree",
+      "MAE": 19.022849809378066,
+      "RMSE": 30.853683049026774,
+      "R-squared": 0.7381878974359972
+    },
+    {
+      "Station": "Hesperian puisto/Ooppera",
+      "Model": "Baseline",
+      "MAE": 100.84100555594516,
+      "RMSE": 141.15699563906898,
+      "R-squared": -0.018273596662248703
+    },
+    {
+      "Station": "Hesperian puisto/Ooppera",
+      "Model": "Linear Regression",
+      "MAE": 61.4592782967732,
+      "RMSE": 87.10974614926445,
+      "R-squared": 0.6122130709080114
+    },
+    {
+      "Station": "Hesperian puisto/Ooppera",
+      "Model": "Decision Tree",
+      "MAE": 40.294966586542934,
+      "RMSE": 71.45203431833094,
+      "R-squared": 0.7390911164086039
+    },
+    {
+      "Station": "Huopalahti (asema)",
+      "Model": "Baseline",
+      "MAE": 37.65456701056209,
+      "RMSE": 53.75097737808473,
+      "R-squared": -0.0011160244261101404
+    },
+    {
+      "Station": "Huopalahti (asema)",
+      "Model": "Linear Regression",
+      "MAE": 23.899361892444787,
+      "RMSE": 34.12637183276471,
+      "R-squared": 0.5964550483977573
+    },
+    {
+      "Station": "Huopalahti (asema)",
+      "Model": "Decision Tree",
+      "MAE": 14.872968943887638,
+      "RMSE": 26.854391741157407,
+      "R-squared": 0.750113771921942
+    },
+    {
+      "Station": "Kaisaniemi/Eläintarhanlahti",
+      "Model": "Baseline",
+      "MAE": 40.95432628072684,
+      "RMSE": 59.34382670857872,
+      "R-squared": -0.017314604903776454
+    },
+    {
+      "Station": "Kaisaniemi/Eläintarhanlahti",
+      "Model": "Linear Regression",
+      "MAE": 25.30559871932015,
+      "RMSE": 37.23786903190927,
+      "R-squared": 0.5994342393513257
+    },
+    {
+      "Station": "Kaisaniemi/Eläintarhanlahti",
+      "Model": "Decision Tree",
+      "MAE": 16.520395294300563,
+      "RMSE": 29.14185844384805,
+      "R-squared": 0.7546767709643848
+    },
+    {
+      "Station": "Kaivokatu",
+      "Model": "Baseline",
+      "MAE": 43.464745549195726,
+      "RMSE": 48.87051732844236,
+      "R-squared": -0.8451382251409303
+    },
+    {
+      "Station": "Kaivokatu",
+      "Model": "Linear Regression",
+      "MAE": 45.48694924626128,
+      "RMSE": 54.108160705536676,
+      "R-squared": -1.261833206996278
+    },
+    {
+      "Station": "Kaivokatu",
+      "Model": "Decision Tree",
+      "MAE": 35.85780327195945,
+      "RMSE": 58.32610314247436,
+      "R-squared": -1.6282154040698287
+    },
+    {
+      "Station": "Kulosaaren silta et.",
+      "Model": "Baseline",
+      "MAE": 9.052201945422997,
+      "RMSE": 13.524970529531318,
+      "R-squared": -0.028809000857237033
+    },
+    {
+      "Station": "Kulosaaren silta et.",
+      "Model": "Linear Regression",
+      "MAE": 6.476888746324859,
+      "RMSE": 9.53200750962626,
+      "R-squared": 0.48898829043666125
+    },
+    {
+      "Station": "Kulosaaren silta et.",
+      "Model": "Decision Tree",
+      "MAE": 4.797566958554745,
+      "RMSE": 8.238713372184268,
+      "R-squared": 0.6182483806684986
+    },
+    {
+      "Station": "Kulosaaren silta po. ",
+      "Model": "Baseline",
+      "MAE": 63.633994511585975,
+      "RMSE": 85.9654288325591,
+      "R-squared": -0.0026712873467031883
+    },
+    {
+      "Station": "Kulosaaren silta po. ",
+      "Model": "Linear Regression",
+      "MAE": 39.97739890721011,
+      "RMSE": 54.013334709641185,
+      "R-squared": 0.6041661846971207
+    },
+    {
+      "Station": "Kulosaaren silta po. ",
+      "Model": "Decision Tree",
+      "MAE": 25.392729866231193,
+      "RMSE": 41.84758261589151,
+      "R-squared": 0.7623971413040608
+    },
+    {
+      "Station": "Kuusisaarentie",
+      "Model": "Baseline",
+      "MAE": 42.83609882616186,
+      "RMSE": 59.4313571304219,
+      "R-squared": -0.003273109524210449
+    },
+    {
+      "Station": "Kuusisaarentie",
+      "Model": "Linear Regression",
+      "MAE": 27.535408116406494,
+      "RMSE": 38.56305343174251,
+      "R-squared": 0.577593390408291
+    },
+    {
+      "Station": "Kuusisaarentie",
+      "Model": "Decision Tree",
+      "MAE": 16.554042303563318,
+      "RMSE": 29.12683864780401,
+      "R-squared": 0.7590235640400923
+    },
+    {
+      "Station": "Käpylä - Pohjoisbaana",
+      "Model": "Baseline",
+      "MAE": 57.364730142998994,
+      "RMSE": 82.95139786614055,
+      "R-squared": -0.006642288932139806
+    },
+    {
+      "Station": "Käpylä - Pohjoisbaana",
+      "Model": "Linear Regression",
+      "MAE": 35.62017917597818,
+      "RMSE": 52.582581280520465,
+      "R-squared": 0.5955064910091663
+    },
+    {
+      "Station": "Käpylä - Pohjoisbaana",
+      "Model": "Decision Tree",
+      "MAE": 22.861045988952633,
+      "RMSE": 41.367773900727414,
+      "R-squared": 0.7496474292518573
+    },
+    {
+      "Station": "Lauttasaaren silta eteläpuoli",
+      "Model": "Baseline",
+      "MAE": 54.95164300577843,
+      "RMSE": 77.2383911740612,
+      "R-squared": -0.004525823832866704
+    },
+    {
+      "Station": "Lauttasaaren silta eteläpuoli",
+      "Model": "Linear Regression",
+      "MAE": 35.61036579846367,
+      "RMSE": 52.437990151106405,
+      "R-squared": 0.5369938679003592
+    },
+    {
+      "Station": "Lauttasaaren silta eteläpuoli",
+      "Model": "Decision Tree",
+      "MAE": 24.287371011478342,
+      "RMSE": 41.771350566259265,
+      "R-squared": 0.7062000604441167
+    },
+    {
+      "Station": "Lauttasaaren silta pohjoispuoli",
+      "Model": "Baseline",
+      "MAE": 49.86172195938672,
+      "RMSE": 70.82881476555586,
+      "R-squared": -0.0029871655861446467
+    },
+    {
+      "Station": "Lauttasaaren silta pohjoispuoli",
+      "Model": "Linear Regression",
+      "MAE": 33.13831655490093,
+      "RMSE": 45.73489346527203,
+      "R-squared": 0.5818127665918778
+    },
+    {
+      "Station": "Lauttasaaren silta pohjoispuoli",
+      "Model": "Decision Tree",
+      "MAE": 21.4943223804307,
+      "RMSE": 38.16633125834353,
+      "R-squared": 0.7087699012088627
+    },
+    {
+      "Station": "Merikannontie",
+      "Model": "Baseline",
+      "MAE": 58.54085635498962,
+      "RMSE": 80.0474193860866,
+      "R-squared": -0.013994123127834879
+    },
+    {
+      "Station": "Merikannontie",
+      "Model": "Linear Regression",
+      "MAE": 37.192601551311796,
+      "RMSE": 50.7307660471624,
+      "R-squared": 0.5927288867954661
+    },
+    {
+      "Station": "Merikannontie",
+      "Model": "Decision Tree",
+      "MAE": 23.077075913064267,
+      "RMSE": 38.92450782830219,
+      "R-squared": 0.7602343153012652
+    },
+    {
+      "Station": "Munkkiniemen silta eteläpuoli",
+      "Model": "Baseline",
+      "MAE": 25.918499493512694,
+      "RMSE": 37.6197401487821,
+      "R-squared": -0.0005622883091984665
+    },
+    {
+      "Station": "Munkkiniemen silta eteläpuoli",
+      "Model": "Linear Regression",
+      "MAE": 17.391855504399242,
+      "RMSE": 25.358288409819618,
+      "R-squared": 0.5453759347460325
+    },
+    {
+      "Station": "Munkkiniemen silta eteläpuoli",
+      "Model": "Decision Tree",
+      "MAE": 10.469152910528729,
+      "RMSE": 18.582315116309978,
+      "R-squared": 0.7558750382436875
+    },
+    {
+      "Station": "Munkkiniemi silta pohjoispuoli",
+      "Model": "Baseline",
+      "MAE": 23.661713180621703,
+      "RMSE": 32.177452351160625,
+      "R-squared": -0.02431152382996138
+    },
+    {
+      "Station": "Munkkiniemi silta pohjoispuoli",
+      "Model": "Linear Regression",
+      "MAE": 15.582761216881899,
+      "RMSE": 20.024239550639386,
+      "R-squared": 0.6033195372654918
+    },
+    {
+      "Station": "Munkkiniemi silta pohjoispuoli",
+      "Model": "Decision Tree",
+      "MAE": 11.540077193490397,
+      "RMSE": 17.75582376352141,
+      "R-squared": 0.6881035738302952
+    },
+    {
+      "Station": "Pitkäsilta länsipuoli",
+      "Model": "Baseline",
+      "MAE": 25.976318500677234,
+      "RMSE": 29.616792640711132,
+      "R-squared": -0.4028378739116012
+    },
+    {
+      "Station": "Pitkäsilta länsipuoli",
+      "Model": "Linear Regression",
+      "MAE": 23.798430453655076,
+      "RMSE": 29.42139251524221,
+      "R-squared": -0.3843881755532499
+    },
+    {
+      "Station": "Pitkäsilta länsipuoli",
+      "Model": "Decision Tree",
+      "MAE": 18.99642226043307,
+      "RMSE": 30.91737810869329,
+      "R-squared": -0.5287509771666117
+    },
+    {
+      "Station": "Ratapihantie",
+      "Model": "Baseline",
+      "MAE": 70.85688358938846,
+      "RMSE": 107.90004760753938,
+      "R-squared": -0.046754971644300314
+    },
+    {
+      "Station": "Ratapihantie",
+      "Model": "Linear Regression",
+      "MAE": 45.557139627506096,
+      "RMSE": 70.80013957328953,
+      "R-squared": 0.5493182340655105
+    },
+    {
+      "Station": "Ratapihantie",
+      "Model": "Decision Tree",
+      "MAE": 31.522619588638502,
+      "RMSE": 58.70776980896279,
+      "R-squared": 0.6901204439510071
+    },
+    {
+      "Station": "Viikin Baana",
+      "Model": "Baseline",
+      "MAE": 22.647044292405393,
+      "RMSE": 34.755104377544015,
+      "R-squared": -0.2990857095882222
+    },
+    {
+      "Station": "Viikin Baana",
+      "Model": "Linear Regression",
+      "MAE": 17.666560392427716,
+      "RMSE": 28.68689308925058,
+      "R-squared": 0.11495033731448834
+    },
+    {
+      "Station": "Viikin Baana",
+      "Model": "Decision Tree",
+      "MAE": 17.424139309636622,
+      "RMSE": 29.033315410368754,
+      "R-squared": 0.09344558872603592
+    }
+  ],
+  "overall_scores": [
+    {
+      "Model": "Baseline",
+      "MAE": 48.33923351780414,
+      "RMSE": 75.64911210195896,
+      "R-squared": 0.08751324905924895,
+      "Negative predictions": 0,
+      "Negative (%)": 0.0
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 32.233543959835494,
+      "RMSE": 49.78339672636373,
+      "R-squared": 0.6048263778445816,
+      "Negative predictions": 28781,
+      "Negative (%)": 17.46409305768776
+    },
+    {
+      "Model": "Decision Tree",
+      "MAE": 21.936281386836594,
+      "RMSE": 41.69677068429681,
+      "R-squared": 0.722780523134701,
+      "Negative predictions": 0,
+      "Negative (%)": 0.0
+    }
+  ]
+}
