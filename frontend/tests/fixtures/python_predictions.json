@@ -1,0 +1,5613 @@
+{
+  "source": "Notebook 04 JSON prediction functions, previously validated against scikit-learn",
+  "tolerance": 1e-07,
+  "cases": [
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -23.860434042450155,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -49.81234031660969,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -47.01032478003556,
+      "tree": 1.092896174863388
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 2.5003425768065615,
+      "tree": 1.092896174863388
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 38.621060144906714,
+      "tree": 4.871212121212121
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 25.92130191147741,
+      "tree": 9.876923076923077
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 34.70584373196471,
+      "tree": 3.116751269035533
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 44.24977237465156,
+      "tree": 4.871212121212121
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 39.48223184629474,
+      "tree": 3.116751269035533
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 15.951230338465686,
+      "tree": 0.7707006369426752
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -31.18831512814397,
+      "tree": 2.226890756302521
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -21.30061775180868,
+      "tree": 0.7707006369426752
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -26.66969318196649,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -35.013421667555356,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -50.96795583929892,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -49.600894653591766,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -23.80847500921346,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -19.288878233180526,
+      "tree": 0.4157303370786517
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -25.291090974737415,
+      "tree": 0.2956989247311828
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -25.855871996614606,
+      "tree": 0.2956989247311828
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -26.36082726093695,
+      "tree": 0.07474226804123711
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -26.239083675432756,
+      "tree": 0.07474226804123711
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -23.69985009888298,
+      "tree": 1.1732283464566928
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -2.9854340412445843,
+      "tree": 7.425196850393701
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 47.05288712481308,
+      "tree": 30.324742268041238
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 84.35580683148126,
+      "tree": 51.47938144329897
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 35.537376176328095,
+      "tree": 22.38144329896907
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 16.26912800184859,
+      "tree": 9.487628865979381
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 19.497230191511836,
+      "tree": 9.487628865979381
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 22.83117179722962,
+      "tree": 9.487628865979381
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 24.442485665783973,
+      "tree": 9.487628865979381
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 30.70252216190595,
+      "tree": 9.487628865979381
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 58.70434697840258,
+      "tree": 30.353951890034363
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 92.0382885830259,
+      "tree": 30.353951890034363
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 79.18153675867742,
+      "tree": 30.353951890034363
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 52.10580683265792,
+      "tree": 20.0979381443299
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 30.405076906442343,
+      "tree": 11.79896907216495
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 14.973507563939659,
+      "tree": 8.293814432989691
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": -1.1998500997038768,
+      "tree": 5.814102564102564
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -14.374120172215925,
+      "tree": 2.8461538461538463
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -20.23360922309701,
+      "tree": 1.1025641025641026
+    },
+    {
+      "station": "Auroransilta",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -17.72575196569223,
+      "tree": 2.2688172043010755
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -29.747280230615047,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -77.21225955073294,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -67.68221613329874,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 34.37936695191964,
+      "tree": 5.1878787878787875
+    },
+    {
+      "station": "Baana",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 86.21725554465552,
+      "tree": 33.333333333333336
+    },
+    {
+      "station": "Baana",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 76.28407477627098,
+      "tree": 33.333333333333336
+    },
+    {
+      "station": "Baana",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 94.5476501280094,
+      "tree": 33.333333333333336
+    },
+    {
+      "station": "Baana",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 136.26981087024575,
+      "tree": 33.333333333333336
+    },
+    {
+      "station": "Baana",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 91.09752591383672,
+      "tree": 5.095588235294118
+    },
+    {
+      "station": "Baana",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 55.550986461667605,
+      "tree": 5.095588235294118
+    },
+    {
+      "station": "Baana",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -34.224993440377595,
+      "tree": 3.4266666666666667
+    },
+    {
+      "station": "Baana",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -35.747159831819864,
+      "tree": 3.4266666666666667
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -34.23564067528538,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -43.7304414815585,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -79.85376489410427,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -78.98930154980184,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -32.353166537570075,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -27.355614616756135,
+      "tree": 2.2333333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -35.39982225266261,
+      "tree": 0.772609819121447
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -37.427364619918194,
+      "tree": 0.772609819121447
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -39.73880529147073,
+      "tree": 0.772609819121447
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -38.1869329155245,
+      "tree": 1.9887640449438202
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -26.779059564718327,
+      "tree": 8.845070422535212
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 2.9815335730436985,
+      "tree": 28.186046511627907
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 67.40738085190792,
+      "tree": 67.97674418604652
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 142.30568572883274,
+      "tree": 117.34108527131782
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 82.73153335176076,
+      "tree": 66.85271317829458
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 36.54509280194851,
+      "tree": 28.310843373493977
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 41.725177533338055,
+      "tree": 28.310843373493977
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 50.36712666190151,
+      "tree": 28.310843373493977
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 56.78873681357493,
+      "tree": 28.310843373493977
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 74.26755032439836,
+      "tree": 28.310843373493977
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 118.88407562432934,
+      "tree": 75.71686746987952
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 172.44127886555438,
+      "tree": 75.71686746987952
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 147.68916029016643,
+      "tree": 63.95180722891566
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 103.74000786973957,
+      "tree": 63.95180722891566
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 64.49212662270874,
+      "tree": 36.89922480620155
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 42.913736852074024,
+      "tree": 26.186046511627907
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 21.894669113785604,
+      "tree": 15.933333333333334
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -3.965500305985408,
+      "tree": 8.216666666666667
+    },
+    {
+      "station": "Baana",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -19.9231273803517,
+      "tree": 3.661111111111111
+    },
+    {
+      "station": "Baana",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -23.31712067460149,
+      "tree": 13.824
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -20.101270227497942,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -40.58846130256419,
+      "tree": 0.8529411764705882
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -34.733473053215356,
+      "tree": 5.5754716981132075
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 16.078217841583832,
+      "tree": 2.0923076923076924
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 23.06851451771611,
+      "tree": 14.990384615384615
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 24.745933436630484,
+      "tree": 27.83076923076923
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 43.026626890854715,
+      "tree": 8.78125
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 57.64163563420036,
+      "tree": 14.990384615384615
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 41.661791037236924,
+      "tree": 3.792307692307692
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 16.163140023950504,
+      "tree": 3.792307692307692
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -22.381221094555947,
+      "tree": 5.940789473684211
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -18.547265712795586,
+      "tree": 1.5
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -20.644975941019567,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -26.000309381525973,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -42.265892326536026,
+      "tree": 0.8529411764705882
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -44.988920926210824,
+      "tree": 0.8529411764705882
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -22.33563360541016,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -17.529203678661002,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -23.489052711530952,
+      "tree": 0.27147766323024053
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -24.74297592020968,
+      "tree": 0.27147766323024053
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -26.122062252477463,
+      "tree": 0.27147766323024053
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -26.23420271109046,
+      "tree": 0.6108247422680413
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -25.538203479245407,
+      "tree": 0.6108247422680413
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -15.98830607118526,
+      "tree": 6.603092783505154
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 3.4405087272509434,
+      "tree": 11.79896907216495
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 49.93398971146434,
+      "tree": 21.0
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 34.308681638428126,
+      "tree": 15.440944881889763
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 15.408550605689165,
+      "tree": 11.240944881889764
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 22.790271032142613,
+      "tree": 11.240944881889764
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 30.15628383325253,
+      "tree": 11.240944881889764
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 31.93396028560153,
+      "tree": 11.240944881889764
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 34.382301388110264,
+      "tree": 11.240944881889764
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 52.353715486818736,
+      "tree": 19.742424242424242
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 81.33897450747583,
+      "tree": 19.742424242424242
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 73.07420889429739,
+      "tree": 19.742424242424242
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 49.205189419425274,
+      "tree": 16.19685039370079
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 30.401671449404503,
+      "tree": 10.456692913385826
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 15.587086006605887,
+      "tree": 7.181102362204724
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 4.421026961856253,
+      "tree": 4.456692913385827
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -7.935069770246875,
+      "tree": 3.3525641025641026
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -15.474742652991283,
+      "tree": 1.1282051282051282
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -11.68637476037671,
+      "tree": 3.7311827956989245
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -38.73785003104223,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -93.20298381491708,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -80.19561677929775,
+      "tree": 7.475409836065574
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 38.71112528061963,
+      "tree": 7.475409836065574
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 84.25270696279581,
+      "tree": 43.31288343558282
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 59.77633007991535,
+      "tree": 43.31288343558282
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 87.9229137412363,
+      "tree": 21.37007874015748
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 115.07224860919635,
+      "tree": 43.31288343558282
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 96.87152426920592,
+      "tree": 14.568306010928962
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 43.67342207815632,
+      "tree": 14.568306010928962
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -59.66601723920503,
+      "tree": 4.879781420765028
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -37.67656564773696,
+      "tree": 4.879781420765028
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -42.933592140720194,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -60.82031770942063,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -97.16593686916409,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -97.11176624212925,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -42.146620023950405,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -33.971910145115196,
+      "tree": 2.758426966292135
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -46.85483699836486,
+      "tree": 1.2564102564102564
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -48.497904406768015,
+      "tree": 0.788659793814433
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -50.518392168303194,
+      "tree": 0.788659793814433
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -50.784039490273415,
+      "tree": 0.788659793814433
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -44.286499433583536,
+      "tree": 4.6299212598425195
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -18.37008549983994,
+      "tree": 20.61855670103093
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 52.24051513741257,
+      "tree": 47.118110236220474
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 151.45484462592276,
+      "tree": 95.16535433070867
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 92.22575521085358,
+      "tree": 63.36220472440945
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 37.45165617962191,
+      "tree": 25.137795275590552
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 43.34360221508567,
+      "tree": 25.137795275590552
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 55.28171828193979,
+      "tree": 25.137795275590552
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 62.10490220363559,
+      "tree": 25.137795275590552
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 77.55382439432223,
+      "tree": 32.39370078740158
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 123.46345925818261,
+      "tree": 67.88188976377953
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 199.66877729639066,
+      "tree": 67.88188976377953
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 183.41533629892757,
+      "tree": 67.88188976377953
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 129.63340141369233,
+      "tree": 67.88188976377953
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 80.35146732679986,
+      "tree": 35.37007874015748
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 51.817081125040716,
+      "tree": 25.653543307086615
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 21.382891049892635,
+      "tree": 17.299212598425196
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -10.005130235731475,
+      "tree": 10.147435897435898
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -28.12890555322176,
+      "tree": 4.47008547008547
+    },
+    {
+      "station": "Hesperian puisto/Ooppera",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -23.658851177008312,
+      "tree": 7.584615384615384
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -14.837628506287675,
+      "tree": 1.0256410256410255
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -43.69269677536788,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -38.71097308341825,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 15.283357316164073,
+      "tree": 1.3355263157894737
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 39.704234686467125,
+      "tree": 6.161904761904762
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 18.722927333500547,
+      "tree": 12.557692307692308
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 30.69336570138738,
+      "tree": 5.06875
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 34.27352831612548,
+      "tree": 6.161904761904762
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 32.411182942567216,
+      "tree": 2.623076923076923
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 12.983082359129977,
+      "tree": 2.623076923076923
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -31.552013923453437,
+      "tree": 1.7814207650273224
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -15.4552363951499,
+      "tree": 1.7814207650273224
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -17.66936249616818,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -26.520566267176306,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -44.234186518522,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -42.53994582752448,
+      "tree": 1.5454545454545454
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -15.215800662975312,
+      "tree": 1.0256410256410255
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -10.650430989978647,
+      "tree": 1.0256410256410255
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -16.55843142111044,
+      "tree": 0.5641025641025641
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -16.560256238628583,
+      "tree": 0.5641025641025641
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -16.917271895955096,
+      "tree": 1.2179487179487178
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -15.310256238735267,
+      "tree": 2.393700787401575
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -8.47631463347889,
+      "tree": 6.78740157480315
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 20.487189013685356,
+      "tree": 22.25257731958763
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 70.42058317000968,
+      "tree": 42.61486486486486
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 74.31474375361908,
+      "tree": 42.61486486486486
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 24.06930580170096,
+      "tree": 19.52577319587629
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 10.812918941517928,
+      "tree": 10.047680412371134
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 14.459816751425809,
+      "tree": 10.047680412371134
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 17.137736459226563,
+      "tree": 10.047680412371134
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 21.99631310114785,
+      "tree": 10.047680412371134
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 32.56109412214444,
+      "tree": 17.804123711340207
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 62.938831345830366,
+      "tree": 36.661417322834644
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 97.23262696334287,
+      "tree": 36.661417322834644
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 73.40051017705474,
+      "tree": 36.661417322834644
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 42.08025470527397,
+      "tree": 22.443298969072163
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 25.270948137364858,
+      "tree": 12.349514563106796
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 15.899597773200792,
+      "tree": 8.74757281553398
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 5.062918942008448,
+      "tree": 5.669291338582677
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -4.858613903860489,
+      "tree": 3.984251968503937
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -12.10861390324198,
+      "tree": 1.6794871794871795
+    },
+    {
+      "station": "Huopalahti (asema)",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -12.348049635416569,
+      "tree": 3.4846153846153847
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -20.04563140934552,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -44.484396641874405,
+      "tree": 0.7608695652173914
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -40.06374562765751,
+      "tree": 0.7608695652173914
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 9.620945619108266,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 33.84190488820843,
+      "tree": 0.7013574660633484
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 4.565342976613248,
+      "tree": 5.666666666666667
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 19.417047690851355,
+      "tree": 0.7013574660633484
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 31.257648476580187,
+      "tree": 0.7013574660633484
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 32.263400092241795,
+      "tree": 0.3230769230769231
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 12.813301842341188,
+      "tree": 0.3230769230769231
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -31.545367362824464,
+      "tree": 1.448
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -18.758115577611413,
+      "tree": 0.11538461538461539
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -21.469064503156243,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -29.49103578511032,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -47.428051701199195,
+      "tree": 0.7608695652173914
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -48.8208824078457,
+      "tree": 0.7608695652173914
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -20.533734143773486,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -16.91227078732038,
+      "tree": 0.06976744186046512
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -18.23579533506462,
+      "tree": 0.4011627906976744
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -18.827052165578323,
+      "tree": 0.4011627906976744
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -19.38726689364357,
+      "tree": 0.5872093023255814
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -18.785522110939592,
+      "tree": 1.0988372093023255
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -17.349456537381457,
+      "tree": 2.318840579710145
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -2.625959271799349,
+      "tree": 10.061538461538461
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 36.518303017493494,
+      "tree": 32.646153846153844
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 82.79699153523951,
+      "tree": 58.46923076923077
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 38.23305711560059,
+      "tree": 28.723076923076924
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 14.62322105351851,
+      "tree": 10.834883720930232
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 18.28114455024529,
+      "tree": 10.834883720930232
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 21.515024331187785,
+      "tree": 10.834883720930232
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 23.440707391012285,
+      "tree": 10.834883720930232
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 30.548904111272524,
+      "tree": 10.834883720930232
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 59.4308713201159,
+      "tree": 34.701550387596896
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 92.5576472715009,
+      "tree": 34.701550387596896
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 72.23196421439758,
+      "tree": 34.701550387596896
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 42.607920502931705,
+      "tree": 22.123076923076923
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 22.564204658901478,
+      "tree": 12.276923076923078
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 11.951089906372694,
+      "tree": 8.4
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 3.0188494705352262,
+      "tree": 6.5
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -6.702462003436926,
+      "tree": 2.723756906077348
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -13.282789871316215,
+      "tree": 1.3591160220994476
+    },
+    {
+      "station": "Kaisaniemi/Eläintarhanlahti",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -11.507171305154142,
+      "tree": 2.6666666666666665
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -23.488677154724233,
+      "tree": 5.674603174603175
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -53.69428177208565,
+      "tree": 5.506666666666667
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -44.65741524842972,
+      "tree": 10.46808510638298
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 32.854280125745376,
+      "tree": 4.928571428571429
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 63.85137085556825,
+      "tree": 20.515151515151516
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 39.14320664703614,
+      "tree": 44.02307692307692
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 54.06422074444557,
+      "tree": 14.035532994923859
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 70.41346404945995,
+      "tree": 20.515151515151516
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 57.210127785282424,
+      "tree": 14.035532994923859
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 25.706971371709766,
+      "tree": 3.75
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -37.94309937952021,
+      "tree": 7.65
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -27.665787764343225,
+      "tree": 3.75
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -25.156856314024584,
+      "tree": 5.674603174603175
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -33.00316282183929,
+      "tree": 5.674603174603175
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -60.28322082783509,
+      "tree": 5.506666666666667
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -65.05673703253281,
+      "tree": 5.506666666666667
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -26.44316221931186,
+      "tree": 5.674603174603175
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -21.588286183268757,
+      "tree": 5.674603174603175
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -28.782058924953667,
+      "tree": 4.390756302521009
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -30.68953319516716,
+      "tree": 6.058201058201059
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -32.947302862932915,
+      "tree": 6.058201058201059
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -32.96990419924404,
+      "tree": 6.058201058201059
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -30.81618120168478,
+      "tree": 5.436507936507937
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -12.991711758894537,
+      "tree": 16.25531914893617
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 22.05498601664912,
+      "tree": 29.57936507936508
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 89.63577563423472,
+      "tree": 52.54761904761905
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 61.227735676304405,
+      "tree": 52.54761904761905
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 33.262272906214875,
+      "tree": 24.726153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 44.902799912148126,
+      "tree": 24.726153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 54.27628596433095,
+      "tree": 24.726153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 57.79449449552179,
+      "tree": 24.726153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 66.14837234280544,
+      "tree": 24.726153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 96.68059606094258,
+      "tree": 46.92063492063492
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 138.84494342068683,
+      "tree": 61.948412698412696
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 124.37621746544974,
+      "tree": 61.948412698412696
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 86.24641868937739,
+      "tree": 44.94444444444444
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 53.47516523191011,
+      "tree": 31.76984126984127
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 35.04752097193594,
+      "tree": 17.56153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 13.11474008083373,
+      "tree": 17.56153846153846
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -4.77415515512315,
+      "tree": 7.2615384615384615
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -15.908612887196124,
+      "tree": 7.2615384615384615
+    },
+    {
+      "station": "Kaivokatu",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -17.13123843222749,
+      "tree": 9.38562091503268
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -3.43850523434362,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -8.005913449452786,
+      "tree": 0.19607843137254902
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -6.933570487440408,
+      "tree": 0.30833333333333335
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 2.4835382981763208,
+      "tree": 0.49
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 7.6576649437093165,
+      "tree": 3.290909090909091
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 6.932721965770347,
+      "tree": 6.1192660550458715
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 8.963645535182696,
+      "tree": 1.9939759036144578
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 13.772711745422356,
+      "tree": 3.290909090909091
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 9.44789241935516,
+      "tree": 1.9939759036144578
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 3.1833113953501346,
+      "tree": 0.5546875
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -4.770821807451918,
+      "tree": 0.5300546448087432
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -3.1407705359358586,
+      "tree": 0.5300546448087432
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -3.891787532522236,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -5.6367310203139445,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -8.049728276058069,
+      "tree": 0.19607843137254902
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -7.958267364267615,
+      "tree": 0.19607843137254902
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -3.6969434929473284,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -2.6187365795660313,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -4.088161184181452,
+      "tree": 0.09055118110236221
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -4.325648905902462,
+      "tree": 0.0048543689320388345
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -4.57753167394337,
+      "tree": 0.0048543689320388345
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -4.355089532562073,
+      "tree": 0.3010752688172043
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -3.604353552741565,
+      "tree": 0.3010752688172043
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -0.4090642059498708,
+      "tree": 1.865979381443299
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 7.6704251036741065,
+      "tree": 5.25984251968504
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 11.422142294332748,
+      "tree": 5.25984251968504
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 4.657570942933469,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 2.2729381025855497,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 3.184616174812038,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 3.567344321387206,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 3.92651996663467,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 5.961848623036976,
+      "tree": 1.646981627296588
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 11.516313519486847,
+      "tree": 4.727034120734908
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 16.37499827254749,
+      "tree": 4.727034120734908
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 13.8401603171535,
+      "tree": 4.727034120734908
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 9.166951512048513,
+      "tree": 3.220472440944882
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 5.816608198182808,
+      "tree": 1.9029126213592233
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 3.075685856171413,
+      "tree": 1.4951456310679612
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 0.6576290531939497,
+      "tree": 1.3076923076923077
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -1.5337349245043963,
+      "tree": 0.468503937007874
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -2.859544478409658,
+      "tree": 0.468503937007874
+    },
+    {
+      "station": "Kulosaaren silta et.",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -2.303371521398189,
+      "tree": 0.5882352941176471
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -29.197262437544932,
+      "tree": 0.8082191780821918
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -65.7038576767563,
+      "tree": 1.719298245614035
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -59.654717618148524,
+      "tree": 1.719298245614035
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 36.842817931323786,
+      "tree": 15.5
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 76.6478483918148,
+      "tree": 15.5
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 44.26123394879477,
+      "tree": 37.260162601626014
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 55.44348008743525,
+      "tree": 15.5
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 67.57817940600538,
+      "tree": 10.575757575757576
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 55.421213470350395,
+      "tree": 10.575757575757576
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 20.517684280843742,
+      "tree": 2.4242424242424243
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -44.26269064286686,
+      "tree": 3.184
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -28.161700177642075,
+      "tree": 1.028673835125448
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -32.26331334196876,
+      "tree": 0.8082191780821918
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -44.3654006692147,
+      "tree": 0.8082191780821918
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -67.71867863240456,
+      "tree": 1.719298245614035
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -65.60190551418974,
+      "tree": 1.719298245614035
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -29.149583005449074,
+      "tree": 0.8082191780821918
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -24.221532125542467,
+      "tree": 0.8082191780821918
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -34.79549205620537,
+      "tree": 0.3424657534246575
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -36.2127104409428,
+      "tree": 0.5547945205479452
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -36.753643866394526,
+      "tree": 1.1164383561643836
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -35.54714760138144,
+      "tree": 2.9726027397260273
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -27.556517940149806,
+      "tree": 4.931972789115647
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 5.727936256512638,
+      "tree": 19.170068027210885
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 73.42032866144439,
+      "tree": 47.61363636363637
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 104.35858661011915,
+      "tree": 47.61363636363637
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 41.99254480388488,
+      "tree": 32.006802721088434
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 16.977109338381727,
+      "tree": 16.08141592920354
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 26.09067051595012,
+      "tree": 16.08141592920354
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 30.475102943864467,
+      "tree": 16.08141592920354
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 34.885896226053916,
+      "tree": 16.08141592920354
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 48.78237303870473,
+      "tree": 16.08141592920354
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 96.39140744463926,
+      "tree": 50.772861356932154
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 145.09625691069328,
+      "tree": 50.772861356932154
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 112.91233379323455,
+      "tree": 50.772861356932154
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 73.62268327086026,
+      "tree": 34.993197278911566
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 48.67224087185855,
+      "tree": 22.693877551020407
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 30.47950823053829,
+      "tree": 16.85034013605442
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 7.811004328589373,
+      "tree": 10.36734693877551
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -12.912565506856009,
+      "tree": 3.946078431372549
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -24.71983511443482,
+      "tree": 2.2941176470588234
+    },
+    {
+      "station": "Kulosaaren silta po. ",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -23.73195228662782,
+      "tree": 3.661290322580645
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -21.170633054653635,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -44.12964749902814,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -38.319655199094456,
+      "tree": 1.650273224043716
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 13.60923637618451,
+      "tree": 1.650273224043716
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 38.65886816954872,
+      "tree": 6.3081761006289305
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 27.457217751917277,
+      "tree": 12.0
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 31.923527093492986,
+      "tree": 4.443396226415095
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 36.23319834719794,
+      "tree": 6.3081761006289305
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 34.50536331837846,
+      "tree": 3.420765027322404
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 8.758258190611777,
+      "tree": 3.420765027322404
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -32.05549831782434,
+      "tree": 1.273224043715847
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -18.88634440419426,
+      "tree": 1.273224043715847
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -23.95167115462993,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -32.38375238977635,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -45.95507089800108,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -41.04038512658284,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -19.770356752746068,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -16.95716482477131,
+      "tree": 0.7528089887640449
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -22.50092501921542,
+      "tree": 0.848780487804878
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -23.37045056657236,
+      "tree": 0.848780487804878
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -23.942101447848845,
+      "tree": 0.848780487804878
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -23.3321293986932,
+      "tree": 0.848780487804878
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -20.213516260323544,
+      "tree": 3.5309278350515463
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -1.446180495804942,
+      "tree": 11.005154639175258
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 52.445242856389925,
+      "tree": 34.645669291338585
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 74.83484139426355,
+      "tree": 47.92125984251968
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 30.501812201682633,
+      "tree": 28.257731958762886
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 10.9908632985533,
+      "tree": 8.78267716535433
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 16.1751698673702,
+      "tree": 8.78267716535433
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 20.257286655277092,
+      "tree": 8.78267716535433
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 22.495425341181324,
+      "tree": 8.78267716535433
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 28.559293953704596,
+      "tree": 8.78267716535433
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 57.577542125942074,
+      "tree": 32.68241469816273
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 91.46166621009436,
+      "tree": 32.68241469816273
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 76.13411146712444,
+      "tree": 32.68241469816273
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 47.999074973629476,
+      "tree": 20.086614173228348
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 27.731739209263026,
+      "tree": 11.184466019417476
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 15.01914796967732,
+      "tree": 7.893203883495145
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": -0.4762899849544766,
+      "tree": 6.5256410256410255
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -11.696180494764617,
+      "tree": 3.7884615384615383
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -18.7071293991626,
+      "tree": 1.5256410256410255
+    },
+    {
+      "station": "Kuusisaarentie",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -17.823117050610794,
+      "tree": 2.1147540983606556
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -20.177987634203358,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -63.58159999563236,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -57.081964379709255,
+      "tree": 2.3962264150943398
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 20.830490995164688,
+      "tree": 2.3962264150943398
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 47.19595601106232,
+      "tree": 10.307692307692308
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 9.605289060454865,
+      "tree": 16.903846153846153
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 33.44480475333364,
+      "tree": 6.49685534591195
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 41.676609252845665,
+      "tree": 10.307692307692308
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 47.4913794400569,
+      "tree": 2.0098039215686274
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 20.651469440789075,
+      "tree": 2.782178217821782
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -43.10463021707422,
+      "tree": 5.967948717948718
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -18.12970213541753,
+      "tree": 2.0098039215686274
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -24.182091035780058,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -37.229950811611715,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -63.63632431692592,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -63.45067827613404,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -20.606932261327643,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -15.486288975572426,
+      "tree": 1.2881355932203389
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -22.837226110190873,
+      "tree": 0.5225225225225225
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -24.161778126760783,
+      "tree": 0.5225225225225225
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -24.68004884442594,
+      "tree": 0.5225225225225225
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -24.32721541124881,
+      "tree": 0.6904761904761905
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -15.779846003105643,
+      "tree": 6.732283464566929
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 35.323285834641894,
+      "tree": 34.142857142857146
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 105.37393049331872,
+      "tree": 73.32432432432432
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 119.20832099895875,
+      "tree": 73.32432432432432
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 42.943700113447875,
+      "tree": 31.3015873015873
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 19.755723633763974,
+      "tree": 15.13012048192771
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 25.10419582601313,
+      "tree": 15.13012048192771
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 27.821198580338294,
+      "tree": 15.13012048192771
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 29.91834878247192,
+      "tree": 15.13012048192771
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 42.55193640499289,
+      "tree": 15.13012048192771
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 93.20124687854468,
+      "tree": 52.855421686746986
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 140.60271697669825,
+      "tree": 52.855421686746986
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 107.32874798129117,
+      "tree": 52.855421686746986
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 66.35228552692351,
+      "tree": 39.904761904761905
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 40.51755406998653,
+      "tree": 21.46825396825397
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 26.31755702993109,
+      "tree": 17.80392156862745
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 9.087034305789697,
+      "tree": 11.303921568627452
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -6.923488672656774,
+      "tree": 4.954802259887006
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -16.250125786477838,
+      "tree": 2.0898876404494384
+    },
+    {
+      "station": "Käpylä - Pohjoisbaana",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -13.772895660567727,
+      "tree": 4.356521739130435
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -33.22145213969683,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -58.75669392921085,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -49.591558470551306,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 5.276722690301688,
+      "tree": 2.7
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 40.05512123734023,
+      "tree": 8.414893617021276
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 29.083821653525582,
+      "tree": 16.579710144927535
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 34.68308945183087,
+      "tree": 8.414893617021276
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 41.86138821603474,
+      "tree": 16.579710144927535
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 35.97741795145049,
+      "tree": 2.3716216216216215
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 23.829621962594043,
+      "tree": 2.3716216216216215
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -24.098082490081246,
+      "tree": 6.539823008849558
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -22.46096848024026,
+      "tree": 2.3716216216216215
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -35.54100635102429,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -45.1241850255591,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -59.84749872060432,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -57.798316476522324,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -32.190970670849524,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -27.038823798839715,
+      "tree": 0.9171270718232044
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -36.11154859334573,
+      "tree": 0.165374677002584
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -37.59584815602473,
+      "tree": 0.165374677002584
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -38.657402261276815,
+      "tree": 0.165374677002584
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -37.57169356590786,
+      "tree": 0.6022099447513812
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -33.38932628717936,
+      "tree": 4.688405797101449
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -10.715243652170855,
+      "tree": 16.848837209302324
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 54.64886453637785,
+      "tree": 38.35606060606061
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 124.47795855631568,
+      "tree": 38.35606060606061
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 54.78029339623546,
+      "tree": 38.35606060606061
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 22.90960827917076,
+      "tree": 10.630952380952381
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 29.590899692293576,
+      "tree": 10.630952380952381
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 33.60851621338221,
+      "tree": 10.630952380952381
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 32.810752038561596,
+      "tree": 10.630952380952381
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 35.74889184318773,
+      "tree": 10.630952380952381
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 51.27205978115723,
+      "tree": 18.061764705882354
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 80.05082557645957,
+      "tree": 18.061764705882354
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 77.70956045202689,
+      "tree": 18.061764705882354
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 56.04123298948364,
+      "tree": 18.061764705882354
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 33.021673907956746,
+      "tree": 7.449275362318841
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 15.304850824514212,
+      "tree": 7.449275362318841
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": -4.943025911287187,
+      "tree": 4.541436464088398
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -21.827361599827434,
+      "tree": 1.4201680672268908
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -30.027844944490084,
+      "tree": 1.4201680672268908
+    },
+    {
+      "station": "Lauttasaaren silta eteläpuoli",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -20.297842753880822,
+      "tree": 3.314516129032258
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -24.042601746215833,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -54.300601708671756,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -44.95384835433715,
+      "tree": 3.040983606557377
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 13.10133250583219,
+      "tree": 3.040983606557377
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 53.3036620351189,
+      "tree": 25.394594594594594
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 34.508548535007364,
+      "tree": 25.394594594594594
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 40.02749335160477,
+      "tree": 12.774647887323944
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 56.47431909374453,
+      "tree": 25.394594594594594
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 49.92777428358414,
+      "tree": 7.366906474820144
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 0.7500812881522859,
+      "tree": 7.366906474820144
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -51.242834760184806,
+      "tree": 0.819672131147541
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -23.69843680732557,
+      "tree": 0.819672131147541
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -27.398976820636413,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -38.32104805951149,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -55.18964441020854,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -52.090429334192066,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -23.133687509794115,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -18.986626194745384,
+      "tree": 0.7815126050420168
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -28.599898208960848,
+      "tree": 0.6629834254143646
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -30.364675100650857,
+      "tree": 0.36944444444444446
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -32.19100505371807,
+      "tree": 0.36944444444444446
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -30.625229993750736,
+      "tree": 1.0939226519337018
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -28.80134574205197,
+      "tree": 2.898550724637681
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -14.521490072997567,
+      "tree": 11.38953488372093
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 18.097328743263393,
+      "tree": 21.8
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 43.06114130206379,
+      "tree": 21.8
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 16.472008163070814,
+      "tree": 10.176470588235293
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 6.308142318085455,
+      "tree": 10.176470588235293
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 15.022609086314358,
+      "tree": 10.176470588235293
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 23.590087751996055,
+      "tree": 10.176470588235293
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 29.326238212875065,
+      "tree": 12.311764705882354
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 38.832344915637805,
+      "tree": 12.311764705882354
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 75.42462585167107,
+      "tree": 37.14666666666667
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 138.80098478024388,
+      "tree": 37.14666666666667
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 120.24964454140871,
+      "tree": 37.14666666666667
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 78.46100374916298,
+      "tree": 22.623529411764707
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 50.0914429789584,
+      "tree": 22.623529411764707
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 32.6276776006204,
+      "tree": 15.009615384615385
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 11.38371957814702,
+      "tree": 10.326923076923077
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -9.589707085768417,
+      "tree": 2.3781512605042017
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -20.339705400608437,
+      "tree": 1.6134453781512605
+    },
+    {
+      "station": "Lauttasaaren silta pohjoispuoli",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -20.904454698139894,
+      "tree": 3.395348837209302
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -31.444141574734665,
+      "tree": 0.4015748031496063
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -58.62401745170399,
+      "tree": 1.5769230769230769
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -50.74701209226086,
+      "tree": 1.5769230769230769
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 14.522702078367544,
+      "tree": 0.9384615384615385
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 44.7146606251649,
+      "tree": 5.295857988165681
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 50.03057800601779,
+      "tree": 11.204918032786885
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 48.109028390203974,
+      "tree": 5.295857988165681
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 57.506457724715986,
+      "tree": 11.204918032786885
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 45.772704960920976,
+      "tree": 1.6923076923076923
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 13.53684397834102,
+      "tree": 1.6923076923076923
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -38.53396967415072,
+      "tree": 4.09433962264151
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -27.910684260246764,
+      "tree": 0.676923076923077
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -34.83059493640109,
+      "tree": 0.4015748031496063
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -42.47148877568047,
+      "tree": 0.4015748031496063
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -59.989654395254334,
+      "tree": 1.5769230769230769
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -53.73870240103474,
+      "tree": 1.5769230769230769
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -29.350541122204177,
+      "tree": 0.4015748031496063
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -27.180544212277297,
+      "tree": 0.4015748031496063
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -33.11505012328314,
+      "tree": 0.3333333333333333
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -33.64550184085774,
+      "tree": 0.3333333333333333
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -34.07321912133769,
+      "tree": 0.3333333333333333
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -33.73292814245798,
+      "tree": 0.5555555555555556
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -29.338037430553122,
+      "tree": 1.984251968503937
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -5.158279971112805,
+      "tree": 15.912371134020619
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 62.7974966401658,
+      "tree": 45.67424242424242
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 71.67077509359362,
+      "tree": 45.67424242424242
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 28.049962185045658,
+      "tree": 22.763779527559056
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 12.679632509325032,
+      "tree": 12.483464566929134
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 22.460841525058846,
+      "tree": 12.483464566929134
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 29.70618137676948,
+      "tree": 12.483464566929134
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 34.28125578943034,
+      "tree": 12.483464566929134
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 46.61982519963724,
+      "tree": 12.483464566929134
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 88.02415049877362,
+      "tree": 38.70603674540683
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 109.0104152595527,
+      "tree": 38.70603674540683
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 86.84946923065803,
+      "tree": 38.70603674540683
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 63.37547095720296,
+      "tree": 21.881889763779526
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 44.898529506842955,
+      "tree": 15.990291262135923
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 28.29106827015066,
+      "tree": 12.970873786407767
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 3.659071754108794,
+      "tree": 8.5
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -16.801187025291863,
+      "tree": 3.826923076923077
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -27.505801288119958,
+      "tree": 0.8376068376068376
+    },
+    {
+      "station": "Merikannontie",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -26.065944426162545,
+      "tree": 4.764705882352941
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -9.37996188267115,
+      "tree": 0.5256410256410257
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -27.544042173584874,
+      "tree": 0.6260869565217392
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -22.728757514605945,
+      "tree": 0.6260869565217392
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 18.969725553710603,
+      "tree": 3.293103448275862
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 30.76754373307209,
+      "tree": 3.293103448275862
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 21.40795668439207,
+      "tree": 6.583333333333333
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 25.840785301384997,
+      "tree": 3.293103448275862
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 23.09380729448015,
+      "tree": 6.583333333333333
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 19.76808477892496,
+      "tree": 2.081967213114754
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 9.262580637386012,
+      "tree": 2.081967213114754
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -19.722327767967883,
+      "tree": 0.726775956284153
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -10.505295640268345,
+      "tree": 0.726775956284153
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -11.189538580968431,
+      "tree": 0.5256410256410257
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -15.551339914624693,
+      "tree": 0.6260869565217392
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -27.95834086862455,
+      "tree": 0.6260869565217392
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -26.78335395043105,
+      "tree": 0.6260869565217392
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -9.22216712147226,
+      "tree": 0.5256410256410257
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -7.951188744554059,
+      "tree": 0.5256410256410257
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -10.266493971485326,
+      "tree": 0.6474358974358975
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -10.711880983065756,
+      "tree": 0.6474358974358975
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -11.052971654018608,
+      "tree": 0.6474358974358975
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -10.75960102002084,
+      "tree": 0.6474358974358975
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -8.3182032778729,
+      "tree": 2.8917525773195876
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 14.400776093792366,
+      "tree": 15.77319587628866
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 64.45167174277734,
+      "tree": 44.195945945945944
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 62.593771637327464,
+      "tree": 44.195945945945944
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 25.486670901082693,
+      "tree": 25.115384615384617
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 12.160055247436482,
+      "tree": 8.409448818897637
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 14.03068069607433,
+      "tree": 8.409448818897637
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 16.057269918468045,
+      "tree": 8.409448818897637
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 17.28160899684329,
+      "tree": 8.409448818897637
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 21.405420049936044,
+      "tree": 8.409448818897637
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 36.05727733531515,
+      "tree": 27.501312335958005
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 51.211153572138485,
+      "tree": 27.501312335958005
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 44.16886669226396,
+      "tree": 27.501312335958005
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 29.543066441596903,
+      "tree": 17.80314960629921
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 19.565260098286224,
+      "tree": 10.145631067961165
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 12.380267014751656,
+      "tree": 7.368932038834951
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 3.3231799557956343,
+      "tree": 5.551282051282051
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -3.2074787568830034,
+      "tree": 2.1538461538461537
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -7.542576099177472,
+      "tree": 1.1794871794871795
+    },
+    {
+      "station": "Munkkiniemen silta eteläpuoli",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -8.825704617973557,
+      "tree": 1.2580645161290323
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -10.588220641527153,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -22.86080315218163,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -18.878713839681243,
+      "tree": 1.7514124293785311
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 9.54566172242195,
+      "tree": 1.7514124293785311
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 27.91663715994923,
+      "tree": 6.6911764705882355
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 21.164224650911294,
+      "tree": 11.78640776699029
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 28.133410342167437,
+      "tree": 6.6911764705882355
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 40.90480157288556,
+      "tree": 11.78640776699029
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 34.128366425911246,
+      "tree": 6.6911764705882355
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 12.517617557116155,
+      "tree": 1.032258064516129
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -13.759488449413873,
+      "tree": 2.711864406779661
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -10.080916168606862,
+      "tree": 1.032258064516129
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -11.872072345612704,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -15.126618638625443,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -24.05752782579576,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -23.287559777272534,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -10.292727038056249,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -9.060969402329441,
+      "tree": 0.7865168539325843
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -12.628591383520648,
+      "tree": 0.15292096219931273
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -12.647045823780847,
+      "tree": 0.15292096219931273
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -13.32354160599656,
+      "tree": 0.15292096219931273
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -13.115327245382977,
+      "tree": 0.25257731958762886
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -11.018793410460276,
+      "tree": 1.4724409448818898
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 0.08835019598224036,
+      "tree": 8.15979381443299
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 22.886738830759903,
+      "tree": 13.765151515151516
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 26.598276100425338,
+      "tree": 13.765151515151516
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 8.601726546214246,
+      "tree": 6.474015748031496
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 4.651208314894692,
+      "tree": 6.474015748031496
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 8.6551231336045,
+      "tree": 6.474015748031496
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 11.788303395014859,
+      "tree": 6.474015748031496
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 13.56327469737485,
+      "tree": 6.474015748031496
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 20.850301124334017,
+      "tree": 9.700787401574804
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 46.14421623577836,
+      "tree": 21.954545454545453
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 53.88474438617359,
+      "tree": 21.954545454545453
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 38.68497396447636,
+      "tree": 14.692913385826772
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 25.93411284933402,
+      "tree": 9.165354330708661
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 17.57475576493359,
+      "tree": 6.504854368932039
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 13.97888893505552,
+      "tree": 5.796116504854369
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 4.735490516361928,
+      "tree": 4.467948717948718
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -4.390801128178557,
+      "tree": 1.8974358974358974
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -8.685864286088467,
+      "tree": 0.9102564102564102
+    },
+    {
+      "station": "Munkkiniemi silta pohjoispuoli",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -8.47405341663908,
+      "tree": 1.435483870967742
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -17.606446361543888,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -30.8080992989726,
+      "tree": 2.9805194805194803
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -25.343171289554142,
+      "tree": 2.9805194805194803
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 14.389650965384753,
+      "tree": 3.8015873015873014
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 45.577898925498125,
+      "tree": 20.234848484848484
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-06-10",
+      "hour": 9,
+      "linear": 113.048843786367,
+      "tree": 125.65985078751036
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 45.19148691945076,
+      "tree": 14.040609137055837
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 55.377479364589675,
+      "tree": 20.234848484848484
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 39.06942372169294,
+      "tree": 14.040609137055837
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 18.633695375887193,
+      "tree": 4.166666666666667
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -17.165518184626016,
+      "tree": 4.672955974842767
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -17.513087669662628,
+      "tree": 2.5307692307692307
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -17.762918015480523,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -21.426403933288167,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -33.034051271668886,
+      "tree": 2.9805194805194803
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -37.26106305039338,
+      "tree": 2.9805194805194803
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -20.554163874882136,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -16.69784959337485,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -21.616482857006307,
+      "tree": 0.7204724409448819
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -23.829074097831707,
+      "tree": 0.4330708661417323
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -26.262174214283885,
+      "tree": 0.4330708661417323
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -28.235095995541336,
+      "tree": 0.4330708661417323
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -23.87743176206417,
+      "tree": 1.6597938144329898
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": -16.571774827924468,
+      "tree": 4.923076923076923
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 6.606144879575471,
+      "tree": 14.656565656565656
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 51.684612031830795,
+      "tree": 14.656565656565656
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 38.93917407591743,
+      "tree": 14.656565656565656
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 21.77402809090792,
+      "tree": 11.1
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 27.590633930191153,
+      "tree": 11.1
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 34.100670426392874,
+      "tree": 11.1
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 34.02950254318282,
+      "tree": 11.1
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 34.253042689163124,
+      "tree": 11.1
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 41.217458747398226,
+      "tree": 13.487878787878788
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 57.228407652142096,
+      "tree": 13.487878787878788
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 53.153590133986995,
+      "tree": 13.487878787878788
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 39.65723976933168,
+      "tree": 13.487878787878788
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 25.237531740463886,
+      "tree": 13.487878787878788
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 16.659064587375084,
+      "tree": 6.532258064516129
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 6.028590135063098,
+      "tree": 6.532258064516129
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -5.338198185845197,
+      "tree": 3.646067415730337
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -12.011555849926392,
+      "tree": 2.168539325842697
+    },
+    {
+      "station": "Pitkäsilta länsipuoli",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -8.970479644706884,
+      "tree": 6.964912280701754
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": -20.410485381507723,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": -63.969973282872346,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": -54.38542247649477,
+      "tree": 3.081967213114754
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 26.0033246276274,
+      "tree": 3.081967213114754
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 57.1796106151826,
+      "tree": 10.352941176470589
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 18.84034833173284,
+      "tree": 20.82608695652174
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 43.581770631182835,
+      "tree": 10.352941176470589
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 55.2956606006251,
+      "tree": 20.82608695652174
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 64.4027062770028,
+      "tree": 4.848739495798319
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 33.42701976157825,
+      "tree": 4.848739495798319
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": -39.28775023741299,
+      "tree": 8.911764705882353
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": -19.408388764941076,
+      "tree": 1.876923076923077
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": -24.31069915883364,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": -38.003466822524466,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": -66.08535710183929,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": -66.82893085547411,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": -21.758151978500386,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": -15.242435692168556,
+      "tree": 1.4269662921348314
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": -23.56959795826262,
+      "tree": 0.7296587926509186
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": -25.14143980595374,
+      "tree": 0.7296587926509186
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": -25.77159694398835,
+      "tree": 0.7296587926509186
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": -24.590812999186024,
+      "tree": 1.5511811023622046
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": -16.415306750887936,
+      "tree": 10.832258064516129
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 25.548048981706987,
+      "tree": 34.59278350515464
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 94.66858883373695,
+      "tree": 67.25984251968504
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 132.46415286957026,
+      "tree": 83.86614173228347
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 56.1999293318371,
+      "tree": 43.25257731958763
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 24.3870075187498,
+      "tree": 20.2251968503937
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 28.663767392682583,
+      "tree": 20.2251968503937
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 33.58855040873098,
+      "tree": 20.2251968503937
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 35.51140479173479,
+      "tree": 20.2251968503937
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 50.507547474830275,
+      "tree": 20.2251968503937
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 100.47668910897868,
+      "tree": 60.86614173228347
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 144.47090308159667,
+      "tree": 60.86614173228347
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 112.89134674528319,
+      "tree": 60.86614173228347
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 71.54612023009324,
+      "tree": 36.968503937007874
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 43.73223408717489,
+      "tree": 23.737864077669904
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 30.361935180280238,
+      "tree": 19.601941747572816
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 14.338791535349724,
+      "tree": 15.070512820512821
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": -3.5136674378447275,
+      "tree": 7.698717948717949
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": -15.192548798205436,
+      "tree": 2.4188034188034186
+    },
+    {
+      "station": "Ratapihantie",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": -12.842785584646126,
+      "tree": 5.553846153846154
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 0,
+      "linear": 6.9120435984404995,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-02-01",
+      "hour": 0,
+      "linear": 0.22751978891668578,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-03-01",
+      "hour": 0,
+      "linear": 0.22751978891668578,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-04-01",
+      "hour": 0,
+      "linear": 8.367856920438388,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-05-01",
+      "hour": 0,
+      "linear": 6.709662646059547,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-06-01",
+      "hour": 0,
+      "linear": 2.3309967819384525,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-07-01",
+      "hour": 0,
+      "linear": 8.367856920438388,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-08-01",
+      "hour": 0,
+      "linear": 5.126329312726211,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-09-01",
+      "hour": 0,
+      "linear": 7.670282496213176,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-10-01",
+      "hour": 0,
+      "linear": 6.9120435984404995,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-11-01",
+      "hour": 0,
+      "linear": 0.22751978891668578,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-12-01",
+      "hour": 0,
+      "linear": 1.2376102119195593,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-02",
+      "hour": 0,
+      "linear": 6.709662646059547,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-03",
+      "hour": 0,
+      "linear": 5.126329312726211,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-04",
+      "hour": 0,
+      "linear": 0.22751978891668578,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-05",
+      "hour": 0,
+      "linear": 2.3309967819384525,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-06",
+      "hour": 0,
+      "linear": 7.670282496213176,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-07",
+      "hour": 0,
+      "linear": 8.367856920438388,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 1,
+      "linear": 6.014084414767119,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 2,
+      "linear": 6.320206863746711,
+      "tree": 0.7687074829931972
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 3,
+      "linear": 6.646737475991609,
+      "tree": 1.8435374149659864
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 4,
+      "linear": 7.0549007412977325,
+      "tree": 1.8435374149659864
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 5,
+      "linear": 8.769186455583446,
+      "tree": 1.8435374149659864
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 6,
+      "linear": 16.361023190277322,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 7,
+      "linear": 27.401839516807925,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 8,
+      "linear": 23.340615027012014,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 9,
+      "linear": 16.564686460030778,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 10,
+      "linear": 14.484686460030778,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 11,
+      "linear": 18.424686460030777,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 12,
+      "linear": 20.164686460030772,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 13,
+      "linear": 20.564686460030774,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 14,
+      "linear": 24.14468646003077,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 15,
+      "linear": 28.584686460030767,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 16,
+      "linear": 31.664686460030765,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 17,
+      "linear": 26.844686460030765,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 18,
+      "linear": 20.364686460030775,
+      "tree": 27.264285714285716
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 19,
+      "linear": 15.904686460030774,
+      "tree": 9.1
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 20,
+      "linear": 13.304686460030776,
+      "tree": 9.1
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 21,
+      "linear": 10.684686460030779,
+      "tree": 3.1466666666666665
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 22,
+      "linear": 8.32468646003078,
+      "tree": 3.1466666666666665
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-01-01",
+      "hour": 23,
+      "linear": 6.944686460030778,
+      "tree": 3.1466666666666665
+    },
+    {
+      "station": "Viikin Baana",
+      "date": "2025-12-31",
+      "hour": 23,
+      "linear": 0.5120141757371613,
+      "tree": 3.1466666666666665
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2027-01-01",
+      "hour": 0,
+      "linear": -26.000309381525973,
+      "tree": 0.6062992125984252
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2028-02-29",
+      "hour": 23,
+      "linear": -11.225245080182509,
+      "tree": 1.1282051282051282
+    },
+    {
+      "station": "Eteläesplanadi",
+      "date": "2030-07-01",
+      "hour": 12,
+      "linear": 88.47775102485603,
+      "tree": 104.92950191570881
+    }
+  ]
+}

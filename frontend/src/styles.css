@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap');
+@import "tailwindcss";
+
+/* Shared design tokens: change these to adjust the whole dashboard. */
+@theme {
+  --breakpoint-sm: 601px;
+  --breakpoint-md: 901px;
+  --breakpoint-lg: 1201px;
+  --breakpoint-xl: 1700px;
+  --font-sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'Manrope', 'Segoe UI', sans-serif;
+  --color-ink: #233d3b;
+  --color-muted: #718275;
+  --color-canvas: #f4f8f2;
+  --color-line: #dfeadc;
+  --color-linear-model: #309041;
+  --color-tree-model: #c88a46;
+}
+
+@layer base {
+  html { @apply scroll-smooth scroll-pt-[25px]; font-size: 14px; }
+  body { @apply m-0 bg-canvas font-sans font-normal text-ink antialiased tabular-nums; }
+  h1, h2, h3 { @apply font-heading font-bold; }
+  button, input, select { font: inherit; }
+  button { @apply cursor-pointer; }
+  button, a { touch-action: manipulation; }
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+    @apply outline-3 outline-offset-4 outline-[#53aa96];
+  }
+  table { @apply w-full border-collapse whitespace-nowrap text-xs; }
+  thead { @apply bg-[#f7f9f6]; }
+  thead th { @apply px-6 py-[13px] text-right text-[12px] font-medium text-muted; }
+  thead th:first-child { @apply text-left; }
+  tbody th, tbody td { @apply border-t border-[#f0f3ee] px-6 py-[13px] text-right; }
+  tbody th { @apply text-left font-medium; }
+  tbody td { @apply text-[#4e6a55]; }
+}
+
+/* Repeated small patterns; each component owns its layout utilities. */
+@layer components {
+  .panel { @apply rounded-[13px] border border-line bg-white shadow-[0_3px_12px_#1b3f2b02]; }
+  .eyebrow { @apply text-[11px] leading-normal font-bold tracking-[1.65px] text-[#667a6c]; }
+  .panel-heading { @apply flex items-center justify-between gap-[15px]; }
+  .panel-heading h2 { @apply mt-[5px] text-[17px] leading-normal tracking-[-.5px]; }
+  .panel-description { @apply mt-2 text-[13px] leading-[1.7] text-muted; }
+  .subtle-tag { @apply rounded-[5px] border border-[#e6ece6] px-2 py-[5px] text-[11px] whitespace-nowrap text-muted; }
+  .chart-caption { @apply mt-1 text-[12px] leading-[1.7] text-muted; }
+  .inline-note { @apply text-[12px] leading-[1.8] text-muted; }
+  .chart-placeholder { @apply grid h-[278px] place-items-center text-xs text-muted; }
+  .data-notice { @apply mb-[18px] rounded-lg border border-[#d4e7ef] bg-[#eff7fb] px-4 py-3 text-[12px] leading-[1.7] text-[#356b82]; }
+  .error-panel { @apply mb-5 p-[25px] text-[14px] leading-[1.8] text-[#8d463e]; }
+  .error-panel h2 { @apply mb-2 text-lg; }
+  .data-notice button, .error-panel button { @apply ml-2.5 rounded-md border border-[#d2dfd4] bg-white px-3 py-[7px]; }
+  #explore label { @apply relative flex flex-col gap-2 text-xs tracking-[.15px] text-[#667e6c]; }
+  #explore input, #explore select { @apply h-[39px] w-full min-w-0 rounded-[7px] border border-[#e6ece6] bg-[#f7f9f6] px-[11px] text-[14px] text-[#294537]; }
+}
+
+/* Leaflet creates its own elements, so its overrides stay in CSS. */
+.leaflet-container { @apply h-full w-full bg-[#e9eee8]; font-family: inherit; }
+.leaflet-control-attribution { font-size: 9px !important; }
+.leaflet-tooltip { font-family: inherit !important; font-size: 12px; }
+.leaflet-interactive { cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Tint the supplied navigation PNGs without changing the original files. */
+.navigation-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  object-fit: contain;
+  filter: brightness(.75);
+}

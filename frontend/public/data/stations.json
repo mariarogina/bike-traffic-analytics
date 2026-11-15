@@ -1,0 +1,102 @@
+{
+  "source_crs": "EPSG:3879",
+  "output_crs": "EPSG:4326",
+  "stations": [
+    {
+      "name": "Auroransilta",
+      "latitude": 60.19124000087206,
+      "longitude": 24.924819970285583
+    },
+    {
+      "name": "Baana",
+      "latitude": 60.16984871132009,
+      "longitude": 24.928270166668096
+    },
+    {
+      "name": "Eteläesplanadi",
+      "latitude": 60.167213868287135,
+      "longitude": 24.944732867837473
+    },
+    {
+      "name": "Hesperian puisto/Ooppera",
+      "latitude": 60.18099464947483,
+      "longitude": 24.931098917215568
+    },
+    {
+      "name": "Huopalahti (asema)",
+      "latitude": 60.21545653805159,
+      "longitude": 24.902872211782615
+    },
+    {
+      "name": "Kaisaniemi/Eläintarhanlahti",
+      "latitude": 60.178199228311755,
+      "longitude": 24.940502313238294
+    },
+    {
+      "name": "Kaivokatu",
+      "latitude": 60.17056003041647,
+      "longitude": 24.941859966799488
+    },
+    {
+      "name": "Kulosaaren silta et.",
+      "latitude": 60.185419836283366,
+      "longitude": 24.992974088154053
+    },
+    {
+      "name": "Kulosaaren silta po. ",
+      "latitude": 60.18636035888285,
+      "longitude": 24.992763743638616
+    },
+    {
+      "name": "Kuusisaarentie",
+      "latitude": 60.1873769415751,
+      "longitude": 24.87259763439415
+    },
+    {
+      "name": "Käpylä - Pohjoisbaana",
+      "latitude": 60.218789984552444,
+      "longitude": 24.94389002708074
+    },
+    {
+      "name": "Lauttasaaren silta eteläpuoli",
+      "latitude": 60.16141712189648,
+      "longitude": 24.893934828933507
+    },
+    {
+      "name": "Lauttasaaren silta pohjoispuoli",
+      "latitude": 60.16275126803821,
+      "longitude": 24.900101011090605
+    },
+    {
+      "name": "Merikannontie",
+      "latitude": 60.17666962868899,
+      "longitude": 24.91371767254834
+    },
+    {
+      "name": "Munkkiniemen silta eteläpuoli",
+      "latitude": 60.19538986340508,
+      "longitude": 24.887512163294506
+    },
+    {
+      "name": "Munkkiniemi silta pohjoispuoli",
+      "latitude": 60.19599162092662,
+      "longitude": 24.888096912427475
+    },
+    {
+      "name": "Pitkäsilta länsipuoli",
+      "latitude": 60.17608326759091,
+      "longitude": 24.949353918243936
+    },
+    {
+      "name": "Ratapihantie",
+      "latitude": 60.20062710218942,
+      "longitude": 24.933012444479267
+    },
+    {
+      "name": "Viikin Baana",
+      "latitude": 60.2227888793807,
+      "longitude": 25.02586297803995
+    }
+  ],
+  "missing_stations": []
+}
