@@ -1,0 +1,164 @@
+{
+  "overall": {
+    "negatives": 28781,
+    "metrics": {
+      "MAE": 28.27324021575489,
+      "RMSE": 47.96492639182925,
+      "R-squared": 0.633168634964927
+    }
+  },
+  "stations": {
+    "Auroransilta": {
+      "negatives": 1616,
+      "metrics": {
+        "MAE": 27.3720821426024,
+        "RMSE": 42.63116882276399,
+        "R-squared": 0.5963872286357729
+      }
+    },
+    "Baana": {
+      "negatives": 1326,
+      "metrics": {
+        "MAE": 55.17169618371849,
+        "RMSE": 87.55638587482835,
+        "R-squared": 0.5916693663743932
+      }
+    },
+    "Eteläesplanadi": {
+      "negatives": 1633,
+      "metrics": {
+        "MAE": 23.857543227051465,
+        "RMSE": 36.13772220729264,
+        "R-squared": 0.6408323269320053
+      }
+    },
+    "Hesperian puisto/Ooppera": {
+      "negatives": 1558,
+      "metrics": {
+        "MAE": 53.78118053736687,
+        "RMSE": 83.83859350636473,
+        "R-squared": 0.6407906455306212
+      }
+    },
+    "Huopalahti (asema)": {
+      "negatives": 1688,
+      "metrics": {
+        "MAE": 20.59821701848366,
+        "RMSE": 32.53080863990619,
+        "R-squared": 0.6333080300138221
+      }
+    },
+    "Kaisaniemi/Eläintarhanlahti": {
+      "negatives": 1695,
+      "metrics": {
+        "MAE": 21.791387571665535,
+        "RMSE": 35.68070206330546,
+        "R-squared": 0.6322345167152152
+      }
+    },
+    "Kaivokatu": {
+      "negatives": 1437,
+      "metrics": {
+        "MAE": 40.79288024806799,
+        "RMSE": 52.00829048510742,
+        "R-squared": -1.0896819470515893
+      }
+    },
+    "Kulosaaren silta et.": {
+      "negatives": 1619,
+      "metrics": {
+        "MAE": 5.793260525615525,
+        "RMSE": 9.28528000622239,
+        "R-squared": 0.515100082888925
+      }
+    },
+    "Kulosaaren silta po. ": {
+      "negatives": 1536,
+      "metrics": {
+        "MAE": 34.54167413076189,
+        "RMSE": 51.35843225419522,
+        "R-squared": 0.6421224735100438
+      }
+    },
+    "Kuusisaarentie": {
+      "negatives": 1661,
+      "metrics": {
+        "MAE": 23.79041667948483,
+        "RMSE": 37.00976631148124,
+        "R-squared": 0.6109364343518973
+      }
+    },
+    "Käpylä - Pohjoisbaana": {
+      "negatives": 1688,
+      "metrics": {
+        "MAE": 30.71893711871695,
+        "RMSE": 50.256344292817374,
+        "R-squared": 0.6305041697768721
+      }
+    },
+    "Lauttasaaren silta eteläpuoli": {
+      "negatives": 1607,
+      "metrics": {
+        "MAE": 30.669998620887043,
+        "RMSE": 50.31806600941317,
+        "R-squared": 0.573673284180868
+      }
+    },
+    "Lauttasaaren silta pohjoispuoli": {
+      "negatives": 1980,
+      "metrics": {
+        "MAE": 27.282715397526925,
+        "RMSE": 42.956742559692344,
+        "R-squared": 0.6310749804462135
+      }
+    },
+    "Merikannontie": {
+      "negatives": 1547,
+      "metrics": {
+        "MAE": 32.33178562320984,
+        "RMSE": 48.740924880577616,
+        "R-squared": 0.624051549880494
+      }
+    },
+    "Munkkiniemen silta eteläpuoli": {
+      "negatives": 1478,
+      "metrics": {
+        "MAE": 15.456405228424707,
+        "RMSE": 24.59566368765997,
+        "R-squared": 0.572309464920701
+      }
+    },
+    "Munkkiniemi silta pohjoispuoli": {
+      "negatives": 1452,
+      "metrics": {
+        "MAE": 13.760951423965718,
+        "RMSE": 19.15000226976241,
+        "R-squared": 0.6372007283454144
+      }
+    },
+    "Pitkäsilta länsipuoli": {
+      "negatives": 1490,
+      "metrics": {
+        "MAE": 20.234029665832978,
+        "RMSE": 27.37776388546903,
+        "R-squared": -0.19874657813624164
+      }
+    },
+    "Ratapihantie": {
+      "negatives": 1512,
+      "metrics": {
+        "MAE": 41.04031360114772,
+        "RMSE": 69.10213941861622,
+        "R-squared": 0.5706764156400752
+      }
+    },
+    "Viikin Baana": {
+      "negatives": 258,
+      "metrics": {
+        "MAE": 17.6182792632331,
+        "RMSE": 28.681205717315944,
+        "R-squared": 0.1153012367739219
+      }
+    }
+  }
+}

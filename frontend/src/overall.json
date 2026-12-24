@@ -1,0 +1,31 @@
+{
+  "year": 2025,
+  "stations": 19,
+  "observations": 164801,
+  "rows": [
+    {
+      "name": "Baseline",
+      "metrics": {
+        "MAE": 48.33923351780414,
+        "RMSE": 75.64911210195896,
+        "R-squared": 0.08751324905924895
+      }
+    },
+    {
+      "name": "Linear Regression",
+      "metrics": {
+        "MAE": 32.233543959835494,
+        "RMSE": 49.78339672636373,
+        "R-squared": 0.6048263778445816
+      }
+    },
+    {
+      "name": "Decision Tree",
+      "metrics": {
+        "MAE": 21.936281386836594,
+        "RMSE": 41.69677068429681,
+        "R-squared": 0.722780523134701
+      }
+    }
+  ]
+}

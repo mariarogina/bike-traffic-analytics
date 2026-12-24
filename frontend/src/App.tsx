@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import Controls from "./components/Controls";
 import PredictionCards from "./components/PredictionCards";
 import StationTable from "./components/StationTable";
+import ModelMetrics from "./components/ModelMetrics";
 import { calendarFeatures, predictBoth } from "./lib/predictions";
 import {
   dailyChart,
@@ -384,6 +385,7 @@ export default function App() {
                     </dl>
                   </section>
                 </div>
+                <ModelMetrics station={station} models={selectedModels} year={data.test_year} />
                 <StationTable
                   data={data}
                   history={history}
