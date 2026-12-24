@@ -1,5 +1,7 @@
 # Helsinki Cycling Explorer
 An interactive web application for exploring and predicting bicycle traffic using official open data from the City of Helsinki.
+<img width="617" height="426" alt="image" src="https://github.com/user-attachments/assets/ad0a40a0-8c43-4265-9341-8d3d97aa3399" />
+
 ## Features
 - Interactive prediction charts 
 - Model performance metrics
